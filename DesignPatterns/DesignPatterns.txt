@@ -1,0 +1,45 @@
+Design Patterns are reusable solutions for a commonly occurring software design problem.
+
+3 categories
+---------------
+1. Creational pattern
+2. Behavioral
+3. Functional pattern
+
+1. Creational pattern
+--------------------------
+Focuses on object creation mechanism, improving flexible and reuse.
+   Types
+   -------
+   1. Singleton        - Ensures a class has only one instance. (reading a prop file once and use thought the project)
+   2. Abstract factory -  Which family of related objects should be created?(SBI/HDFC components)
+   3. Factory method   -  Which object should be created?(UPI/Card Payment)  / Creates objects via a common interface.
+   4. Builder          -  Constructs complex objects step-by-step.
+   5. Prototype        -  Clones existing objects.
+
+
+
+2. Behavioral pattern
+-----------------------------------
+How do objects communicate and distribute responsibilities?
+
+   1. Chain of Responsibility
+   2. Command
+   3. Strategy
+     etc....
+
+3. Functional pattern
+----------------------------
+These define how classes and objects are composed to form larger structures.
+
+   1. Adapter – Allows incompatible interfaces to work together.
+   2.  Bridge – Separates abstraction from implementation.
+   3. Composite – Treats individual objects and compositions uniformly.
+   4. Decorator – Adds behavior dynamically.
+   5. Facade – Simplifies complex subsystems.
+   6. Proxy – Controls access to another object.
+
+
+
+
+

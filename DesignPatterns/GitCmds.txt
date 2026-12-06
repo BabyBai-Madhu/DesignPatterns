@@ -1,0 +1,63 @@
+
+Command                                                               Meaning
+----------------------------------------------------------------------------------
+git reset --soft HEAD~1                       Remove last commit but keep changes staged
+
+git reset --mixed HEAD~1                      Remove last commit and unstage changes, keeping files
+
+git reset --hard HEAD~1                       Remove last commit and discard tracked working changes
+
+Stash                                         When u have incomplete code in local - u can save as stash and later apply
+
+cherry-pick                                   you need only one commit from another branch
+
+rebase                                        update my feature branch with the latest changes from develop
+                                               by reapplying my commits on top of it
+
+reset                                         undo recent commits.
+
+
+
+# BRANCHING
+git branch
+git checkout -b feature/payment
+git switch develop
+
+# FETCH AND PULL
+git fetch origin              //it will fetch latest changes but not merge to current branch
+git pull origin develop      //it will fetch latest changes and  merge to current branch
+
+# MERGE
+git merge develop
+
+# REBASE                         // update my feature branch with the latest changes from develop
+git rebase develop
+git rebase --continue
+git rebase --abort
+
+# CHERRY PICK
+git cherry-pick <commit-id>
+git cherry-pick --continue
+git cherry-pick --abort
+
+# STASH
+git stash
+git stash list
+git stash pop
+git stash apply
+
+# REVERT
+git revert <commit-id>
+
+# RESET
+git reset --soft HEAD~1                  // undo recent commits.
+git reset --mixed HEAD~1
+
+# HISTORY
+git log --oneline --graph --all
+git reflog
+
+# PULL REQUEST SUPPORT
+git status
+git diff
+git push origin feature/payment
