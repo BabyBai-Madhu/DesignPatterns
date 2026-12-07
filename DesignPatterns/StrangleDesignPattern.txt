@@ -1,0 +1,3 @@
+The Strangler Fig pattern is a software architecture pattern used to
+gradually migrate a legacy application to a new application without
+replacing everything at once.
